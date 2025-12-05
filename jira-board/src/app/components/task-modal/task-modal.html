@@ -1,0 +1,15 @@
+<div class="modal-backdrop" (click)="cancel()"></div>
+<div class="modal">
+  <h3>Add Task — {{ columnKey }}</h3>
+  <label>Task Title</label>
+  <input [(ngModel)]="title" />
+  <label>Task ID</label>
+  <input [(ngModel)]="id" />
+  <label>Description</label>
+  <textarea rows="4" [(ngModel)]="description"></textarea>
+
+  <div class="modal-actions">
+    <button (click)="submit()">Add</button>
+    <button (click)="cancel()">Cancel</button>
+  </div>
+</div>

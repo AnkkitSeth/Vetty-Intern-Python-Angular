@@ -1,0 +1,16 @@
+<div class="login-wrapper">
+  <div class="card">
+    <h2>Jira Board - Login</h2>
+    <form (ngSubmit)="login()">
+      <label>Email</label>
+      <input type="email" [(ngModel)]="email" name="email" required />
+      <label>Password</label>
+      <input type="password" [(ngModel)]="password" name="password" required />
+      <button type="submit">Login</button>
+    </form>
+
+    <div class="hint">
+      <small>Use: admin@test.com / admin123</small>
+    </div>
+  </div>
+</div>

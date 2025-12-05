@@ -1,0 +1,42 @@
+:host {
+  display: block;
+}
+
+/* Light Jira-like task card */
+.task-card {
+  background: #ffffff !important;
+  border-radius: 10px;
+  padding: 14px 16px;
+  box-shadow: 0px 3px 10px rgba(0, 0, 0, 0.12);
+  border: 1px solid #ddd;
+  cursor: grab;
+  color: #333 !important;
+  transition: 0.2s ease;
+}
+
+.task-card:hover {
+  box-shadow: 0px 6px 14px rgba(0, 0, 0, 0.18);
+}
+
+.task-id {
+  background: #f1f1f7;
+  color: #333;
+  padding: 3px 8px;
+  border-radius: 6px;
+  font-size: 12px;
+  font-weight: 600;
+  display: inline-block;
+  margin-bottom: 6px;
+}
+
+.task-title {
+  font-size: 15px;
+  font-weight: 600;
+  margin-bottom: 4px;
+  color: #222;
+}
+
+.task-desc {
+  font-size: 13px;
+  opacity: 0.8;
+}

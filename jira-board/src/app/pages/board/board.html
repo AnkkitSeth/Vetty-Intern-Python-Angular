@@ -1,0 +1,41 @@
+<div class="layout">
+    <aside class="sidebar">
+        <h2>Design team</h2>
+
+        <ul>
+            <li>Roadmap</li>
+            <li class="active">Board</li>
+            <li>Add item</li>
+            <li>Project settings</li>
+        </ul>
+    </aside>
+
+    <main class="content">
+        <h1 class="board-title">✨ Jira board (Vetty) ✨</h1>
+
+        <div class="board">
+            <div class="column" *ngFor="let col of columnsMeta">
+                <div class="col-header">
+                    <h3>{{ col.name }}</h3>
+                </div>
+
+                <div cdkDropList [id]="col.key" [cdkDropListData]="board.columns[col.key]" class="task-list"
+                    (cdkDropListDropped)="drop($event, col.key)">
+
+                    <div class="task-wrapper" *ngFor="let t of board.columns[col.key]; let i = index" cdkDrag>
+                        <app-task-card [task]="t"></app-task-card>
+                    </div>
+                    <div class="add-task-card" (click)="openModalFor(col.key)">
+                        +
+                    </div>
+                </div>
+
+
+            </div>
+
+        </div>
+    </main>
+</div>
+
+<app-task-modal *ngIf="showModal" [columnKey]="modalColumn" (close)="onModalClose()"
+    (addTask)="onAddTask($event)"></app-task-modal>

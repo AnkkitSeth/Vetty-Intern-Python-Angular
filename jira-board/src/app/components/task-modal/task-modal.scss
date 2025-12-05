@@ -1,0 +1,33 @@
+.modal-backdrop {
+  position: fixed;
+  inset: 0;
+  background: rgba(3,7,18,0.6);
+}
+.modal {
+  position: fixed;
+  left: 50%;
+  top: 40%;
+  transform: translate(-50%, -40%);
+  width: 360px;
+  padding: 18px;
+  border-radius: 8px;
+  background: #071124;
+  color: #fff;
+  z-index: 40;
+}
+.modal-actions {
+  display: flex;
+  gap: 8px;
+  margin-top: 12px;
+}
+input, textarea {
+  width: 100%;
+  margin: 6px 0 12px;
+  padding: 8px;
+  border-radius: 4px;
+  background: #071124;
+  color: #fff;
+  border: 1px solid #223244;
+}
+button { padding: 8px 12px; border-radius: 6px; border: none; background: #2563eb; color: #fff; }
+button:last-child { background: #334155; }
